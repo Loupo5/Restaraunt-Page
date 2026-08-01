@@ -1,4 +1,16 @@
-import { hello } from "./page.js"
+import {hello, renderPage} from "./home.js"
 import "./style.css"
 
+
+const header = document.querySelector("header")
+const nav = document.querySelector("nav")
+const homeBtn = document.getElementById("home")
+const menuBtn = document.getElementById("menu")
+const aboutBtn = document.getElementById("about")
+
+homeBtn.textContent = "Home"
+menuBtn.textContent = "Menu"
+aboutBtn.textContent = "About"
+
 console.log(hello)
+renderPage()
