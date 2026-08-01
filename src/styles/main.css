@@ -17,11 +17,12 @@ header {
     align-items: center;
 }
 header nav button {
-    padding: 1.5rem;
+    padding: 5px;
     width: 7rem;
     border-radius: 1rem;
     background-color: white;
     margin: 0 2rem;
+    font-size: 1.3em;
 }
 
 #content {
