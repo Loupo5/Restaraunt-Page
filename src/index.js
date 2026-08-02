@@ -1,5 +1,6 @@
 import {hello, renderPage} from "./home.js"
 import "./styles/main.css"
+import "./styles/home.css"
 
 
 const header = document.querySelector("header")

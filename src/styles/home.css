@@ -1,0 +1,34 @@
+.introText {
+    color: whitesmoke;
+    font-size: 1.5em;
+    line-height: 1.4;
+    max-width: 80%;
+    margin-bottom: 1em;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.5);
+    height: 15em;
+    width: 80%;
+    border-radius: 50px 10px;
+    position: relative;
+}
+
+.hours-title {
+    color: black;
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+.week-container {
+    position: absolute;
+    left: 3rem;
+    width: 60%;
+    text-align: left;
+}
+
+.day-hours {
+    color: black;
+    font-size: 1.2em;
+    margin-bottom: 5px;
+}
