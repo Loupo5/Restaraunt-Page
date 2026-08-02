@@ -1,10 +1,10 @@
-export const hello = "HEllo nikkla"
     
 
 
 
 export function renderPage() {
     const content = document.querySelector(".content-area")
+    content.replaceChildren()
     const title = document.createElement("p")
     title.classList.add("title")
     const introText = document.createElement("p")

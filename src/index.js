@@ -1,6 +1,8 @@
-import {hello, renderPage} from "./home.js"
+import { renderPage } from "./home.js"
+import { renderMenuPage } from "./menu.js"
 import "./styles/main.css"
 import "./styles/home.css"
+import "./styles/menu.css"
 
 
 const header = document.querySelector("header")
@@ -15,5 +17,8 @@ homeBtn.textContent = "Home"
 menuBtn.textContent = "Menu"
 aboutBtn.textContent = "About"
 
-console.log(hello)
+homeBtn.addEventListener("click", renderPage)
+
+menuBtn.addEventListener("click", renderMenuPage)
+
 renderPage()
