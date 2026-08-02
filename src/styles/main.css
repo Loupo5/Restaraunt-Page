@@ -30,20 +30,31 @@ header nav button {
     width: 100%;
     display: flex;
     justify-content: center;
-    background: url("images/tortilla-wrap-background-1647335521Bfm.jpg") no-repeat center;
+    background: url("../images/tortilla-wrap-background-1647335521Bfm.jpg") no-repeat center;
     background-size: cover;
     opacity: 0.5;
     z-index: -1;
 }
 .content-area {
-    background: black;
-    opacity: 0.7;
+    background: rgba(0, 0, 0, 0.7);
+    z-index: -1;
     width: 40vw;
     display: flex;
-    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+}
+.title {
+    font-size: 4em;
+    color: goldenrod;
+    font-weight: bold;
+    z-index: 1;
+    margin: 10px 0 15px 0;
 }
 
 .introText {
-    color: purple;
+    color: whitesmoke;
     font-size: 1.5em;
+    line-height: 1.4;
+    max-width: 80%;
 }

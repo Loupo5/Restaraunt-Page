@@ -1,5 +1,5 @@
 import {hello, renderPage} from "./home.js"
-import "./style.css"
+import "./styles/main.css"
 
 
 const header = document.querySelector("header")
@@ -7,6 +7,8 @@ const nav = document.querySelector("nav")
 const homeBtn = document.getElementById("home")
 const menuBtn = document.getElementById("menu")
 const aboutBtn = document.getElementById("about")
+
+
 
 homeBtn.textContent = "Home"
 menuBtn.textContent = "Menu"
