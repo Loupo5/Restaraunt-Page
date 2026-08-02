@@ -32,7 +32,10 @@ export function renderPage() {
     for (let day of weekdays) {
         const dayHours = document.createElement("p")
         dayHours.classList.add("day-hours")
-        dayHours.textContent = `${day.toUpperCase()}---------- 7AM - 4PM`
+        if (day === "saturday" || day === "sunday") {
+            dayHours.textContent = `${day.toUpperCase()}--------- 9AM - 6PM`
+        }
+        else {dayHours.textContent = `${day.toUpperCase()}---------- 7AM - 4PM`}
         weekContainer.appendChild(dayHours)
     }
     container.appendChild(weekContainer)

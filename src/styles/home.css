@@ -8,7 +8,7 @@
 
 .container {
     background: rgba(255, 255, 255, 0.5);
-    height: 15em;
+    height: 20em;
     width: 80%;
     border-radius: 50px 10px;
     position: relative;
@@ -22,13 +22,13 @@
 
 .week-container {
     position: absolute;
-    left: 3rem;
-    width: 60%;
+    left: 6rem;
+    width: 90%;
     text-align: left;
 }
 
 .day-hours {
     color: black;
     font-size: 1.2em;
-    margin-bottom: 5px;
+    margin-bottom: 15px;
 }
