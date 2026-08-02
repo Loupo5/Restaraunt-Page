@@ -20,7 +20,7 @@ export function renderPage() {
     content.appendChild(container)
 
     const hoursTitle = document.createElement("p")
-    hoursTitle.classList.add("hours-title")
+    hoursTitle.classList.add("sub-title")
     hoursTitle.textContent = "Hours"
     container.appendChild(hoursTitle)
 
@@ -31,7 +31,7 @@ export function renderPage() {
 
     for (let day of weekdays) {
         const dayHours = document.createElement("p")
-        dayHours.classList.add("day-hours")
+        dayHours.classList.add("sub-text")
         if (day === "saturday" || day === "sunday") {
             dayHours.textContent = `${day.toUpperCase()}--------- 9AM - 6PM`
         }
@@ -39,4 +39,19 @@ export function renderPage() {
         weekContainer.appendChild(dayHours)
     }
     container.appendChild(weekContainer)
+
+    const locationContainer = document.createElement("div")
+    locationContainer.classList.add("location-container")
+    content.appendChild(locationContainer)
+
+    const locationTitle = document.createElement("p")
+    locationTitle.classList.add("sub-title")
+    locationTitle.textContent = "Location"
+    locationContainer.appendChild(locationTitle)
+
+    const locationInfo = document.createElement("p")
+    locationInfo.classList.add("sub-text")
+    locationInfo.textContent = "Doom'oh'bransk 777, East Wheatopia"
+
+    locationContainer.appendChild(locationInfo)
 }

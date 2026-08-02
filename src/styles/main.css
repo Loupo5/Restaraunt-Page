@@ -26,7 +26,7 @@ header nav button {
 }
 
 #content {
-    height: 1500px;
+    height: auto;
     width: 100%;
     display: flex;
     justify-content: center;
@@ -43,6 +43,7 @@ header nav button {
     align-items: center;
     flex-direction: column;
     text-align: center;
+    height: auto;
 }
 .title {
     font-size: 4em;
